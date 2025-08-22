@@ -170,6 +170,40 @@ mininet> addlink h1 h2 bw=10
 Link already exists between h1 and h2
 ```
 
+## Extended CLI with `removelink`
+
+```bash
+mininet> help removelink
+
+Remove a link between two nodes.
+        Usage: removelink node1 node2
+
+        Examples:
+            removelink h1 s1    # Remove link between h1 and s1
+            removelink h2 h3    # Remove link between h2 and h3
+
+        Note: This will remove the first link found between the nodes.
+```
+
+Examples:
+
+```bash
+mininet> h1 ping h2
+
+PING 192.168.12.2 (192.168.12.2) 56(84) bytes of data.
+64 bytes from 192.168.12.2: icmp_seq=1 ttl=64 time=0.310 ms
+...
+
+mininet> removelink h1 h2
+
+Removed link between h1 and h2
+
+mininet> h1 ping h2
+
+*** defaultIntf: warning: h2 has no interfaces
+*** Error: node h2 has no interfaces - cannot resolve IP address
+```
+
 ## Extended CLI with `updatelink`
 
 ```bash
