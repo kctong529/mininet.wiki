@@ -117,6 +117,10 @@ available nodes are: c0 h1 h2
 
 mininet> links
 # No individual link customization possible here
+
+mininet> h1 ping h2
+*** defaultIntf: warning: h2 has no interfaces
+*** Error: node h2 has no interfaces - cannot resolve IP address
 ```
 
 ## Extended CLI with `addlink`
